@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Kavya-H-M
-- 👀 I’m interested in Web Development and Frontend Development
-- 🌱 I’m currently learning Full stack Development
-- 💞️ I’m looking to collaborate on Frontend Development
+- 👀 I’m experience account manager and product management aspirant 
+- 🌱 I’m currently learning AI automation and build Amazing website without AI slop
+- 💞️ I am open to any opportunity that aligns with profile
 - 📫 How to reach me kavyahm072000@gmail.com
 
 <!---
